@@ -103,6 +103,5 @@ h2 { margin:0; font-size:clamp(30px,3vw,42px); line-height:1.15; }
   .hero-art { min-height:210px; }
   .section,.contact-inner { padding:52px 24px; }
 }
-@media(max-width:900px) { #contact-details { scroll-margin-top:180px; } }
 @media(prefers-reduced-motion:reduce) { .art-orbit,.art-card { animation:none; } }
 </style>

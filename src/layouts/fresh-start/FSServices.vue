@@ -71,37 +71,6 @@
           </article>
         </div>
       </section>
-      <section class="services-section home-services">
-        <h2 class="group-title">Home services</h2>
-        <p class="group-intro">Discover practical services to clean, maintain, and refresh your home. Contact us to discuss your project and availability.</p>
-        <div class="service-grid">
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="1" /><path d="M12 4v16M4 12h16M16.5 2v3M15 3.5h3" /></svg></span>
-            <h3>Cleaning &amp; window service</h3><p>Ask about home cleaning and window-cleaning options for your space.</p>
-          </article>
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z" /></svg></span>
-            <h3>Electrical</h3><p>Electrical service for home projects, subject to availability and applicable licensing.</p>
-          </article>
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h7l3 3-3 3H4V6Zm10 3h4M8 12v5a2 2 0 0 0 2 2h2" /><path d="m19 12 1 1m-2 2 1 1m-3 0 1 1" /></svg></span>
-            <h3>Pressure washing &amp; exterior care</h3><p>Refresh exterior surfaces with pressure-washing and outdoor upkeep options.</p>
-          </article>
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="14" height="7" rx="1" /><path d="M17 6h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6v2m-2 0h4v6h-4z" /></svg></span>
-            <h3>Drywall &amp; painting</h3><p>Help with drywall touch-ups and painting projects around the home.</p>
-          </article>
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m14 4 2-2 5 5-2 2-5-5ZM15 5l-3 3m4 0L6 20l-2 1 1-2L15 7" /><path d="m3 13 3-3 3 3-3 3-3-3Z" /></svg></span>
-            <h3>Carpentry &amp; trim</h3><p>Carpentry repairs and trim work to help finish or refresh your space.</p>
-          </article>
-          <article class="home-service-card">
-            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m3 11 9-7 9 7M5 10v8h14v-8M3 19h18M18 19v2" /><path d="M8 8h8" /></svg></span>
-            <h3>Roof &amp; gutter maintenance</h3><p>Ask about routine roof and gutter upkeep for your home.</p>
-          </article>
-        </div>
-      </section>
-      <aside class="notice" style="margin-top: 3rem; margin-bottom: 3rem"><strong>Every project is different.</strong><p>Service availability, scope, and pricing depend on your needs. Electrical and other regulated work must be handled by appropriately licensed professionals where required. Contact us to discuss your project.</p></aside>
       <section class="team-section" aria-labelledby="team-heading">
         <div class="team-inner">
           <div>
@@ -112,13 +81,45 @@
             <router-link class="team-link" to="/freshstart/how-it-works">See how it works <span aria-hidden="true">↗</span></router-link>
           </div>
           <figure>
-            <img src="https://images.unsplash.com/photo-1601654717399-7486d5ebedca?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Moving crew gathered next to a moving truck" loading="lazy" />
-            <figcaption>Stock photo: Metropolis Moving crew, via Unsplash.</figcaption>
+            <img src="https://images.unsplash.com/photo-1614359835514-92f8ba196357?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A crew moving a large framed item beside a truck" loading="lazy" />
+            <figcaption>Stock photo for illustration.</figcaption>
           </figure>
+        </div>
+      </section>
+      <section class="services-section home-services">
+        <h2 class="group-title">Home services</h2>
+        <p class="group-intro">Discover practical services to clean, maintain, and refresh your home. Contact us to discuss your project and availability.</p>
+        <div class="service-grid home-service-grid">
+          <article class="home-service-card">
+            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="1" /><path d="M12 4v16M4 12h16M16.5 2v3M15 3.5h3" /></svg></span>
+            <h3>Cleaning &amp; window service</h3><p>Ask about home cleaning and window-cleaning options for your space.</p>
+            <router-link class="home-service-link" to="/freshstart/services/window-cleaning" aria-label="Explore window cleaning options">Explore options <span aria-hidden="true">↗</span></router-link>
+          </article>
+          <article class="home-service-card">
+            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h7l3 3-3 3H4V6Zm10 3h4M8 12v5a2 2 0 0 0 2 2h2" /><path d="m19 12 1 1m-2 2 1 1m-3 0 1 1" /></svg></span>
+            <h3>Pressure washing &amp; exterior care</h3><p>Refresh exterior surfaces with pressure-washing and outdoor upkeep options.</p>
+            <router-link class="home-service-link" to="/freshstart/services/pressure-washing" aria-label="Explore pressure washing options">Explore options <span aria-hidden="true">↗</span></router-link>
+          </article>
+          <article class="home-service-card">
+            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="14" height="7" rx="1" /><path d="M17 6h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6v2m-2 0h4v6h-4z" /></svg></span>
+            <h3>Drywall &amp; painting</h3><p>Help with drywall touch-ups and painting projects around the home.</p>
+            <router-link class="home-service-link" to="/freshstart/services/painting" aria-label="Explore painting options">Explore options <span aria-hidden="true">↗</span></router-link>
+          </article>
+          <article class="home-service-card">
+            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m14 4 2-2 5 5-2 2-5-5ZM15 5l-3 3m4 0L6 20l-2 1 1-2L15 7" /><path d="m3 13 3-3 3 3-3 3-3-3Z" /></svg></span>
+            <h3>Carpentry &amp; trim</h3><p>Carpentry repairs and trim work to help finish or refresh your space.</p>
+            <router-link class="home-service-link" to="/freshstart/services/carpentry-trim" aria-label="Explore carpentry and trim options">Explore options <span aria-hidden="true">↗</span></router-link>
+          </article>
+          <article class="home-service-card">
+            <span class="home-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m3 11 9-7 9 7M5 10v8h14v-8M3 19h18M18 19v2" /><path d="M8 8h8" /></svg></span>
+            <h3>Roof &amp; gutter maintenance</h3><p>Ask about routine roof and gutter upkeep for your home.</p>
+            <router-link class="home-service-link" to="/freshstart/services/roof-gutter-maintenance" aria-label="Explore roof and gutter maintenance options">Explore options <span aria-hidden="true">↗</span></router-link>
+          </article>
         </div>
       </section>
       <section class="bottom-cta">
         <h2>Let’s find the right help for your home.</h2>
+        <p>Every project is different. Tell us what you have in mind and we can discuss the scope, availability, and pricing that fit your needs. Electrical and other regulated work must be handled by appropriately licensed professionals where required.</p>
         <router-link class="button" to="/freshstart/contact">Tell us what you need <span aria-hidden="true">↗</span></router-link>
       </section>
     </main>
@@ -158,7 +159,7 @@ import FSPageLayout from "./FSPageLayout.vue";
 .home-services .group-intro { margin-right:auto; margin-left:auto; }
 .service-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
 .service-grid article { min-height:210px; padding:26px 23px; border:1px solid #e1e9ee; }
-.moving-card { position:relative; overflow:hidden; background:linear-gradient(145deg,#f7fbfd,#edf4f8); box-shadow:0 7px 20px #315a780d; transition:transform 220ms ease,box-shadow 220ms ease,background 220ms ease; }
+.moving-card { position:relative; overflow:hidden; background:#fff; box-shadow:0 7px 20px #315a780d; transition:transform 220ms ease,box-shadow 220ms ease,border-color 220ms ease; }
 .moving-card::before { position:absolute; top:0; right:0; left:0; height:4px; background:linear-gradient(90deg,#3e78a0,#7eb5d4,#d6b77c); content:""; transition:height 220ms ease; }
 .moving-card-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
 .moving-card .card-number { color:#477a9c; font-family:Georgia,"Times New Roman",serif; font-size:14px; letter-spacing:.4px; }
@@ -167,28 +168,23 @@ import FSPageLayout from "./FSPageLayout.vue";
 .moving-card h3 { margin:0 0 10px; font-family:Georgia,"Times New Roman",serif; font-size:20px; font-weight:400; transition:color 220ms ease; }
 .moving-card p { margin:0; color:var(--muted); font-size:12px; line-height:1.8; transition:color 220ms ease; }
 .card-detail { display:flex; justify-content:space-between; align-items:center; margin-top:19px; padding-top:12px; border-top:1px solid #d5e3eb; color:#477a9c; font-size:10px; font-weight:700; letter-spacing:.35px; transition:color 220ms ease,border-color 220ms ease; }
-.moving-card:hover,.moving-card:focus-within { transform:translateY(-7px); background:linear-gradient(145deg,#3f83ad,#326b91); border-color:#39799f; box-shadow:0 18px 34px #315a7833; }
-.moving-card:hover::before,.moving-card:focus-within::before { height:6px; background:linear-gradient(90deg,#f0d99d,#fff,#a9d8ec); }
-.moving-card:hover .moving-icon,.moving-card:focus-within .moving-icon { color:#fff; background:#ffffff2e; transform:rotate(-5deg) scale(1.07); }
-.moving-card:hover .card-number,.moving-card:focus-within .card-number,.moving-card:hover h3,.moving-card:focus-within h3,.moving-card:hover p,.moving-card:focus-within p,.moving-card:hover .card-detail,.moving-card:focus-within .card-detail { color:#fff; }
-.moving-card:hover .card-detail,.moving-card:focus-within .card-detail { border-color:#ffffff60; }
-.home-service-card { min-height:190px !important; padding:23px 21px !important; border:1px solid #c8dce8 !important; border-top:4px solid #7da8c0 !important; border-radius:4px; background:#fff; box-shadow:0 5px 14px #315a7818; transition:transform 180ms ease,border-color 180ms ease,box-shadow 180ms ease; }
-.home-service-card:hover { transform:translateY(-3px); border-color:#8fb4ca !important; border-top-color:#3e78a0 !important; box-shadow:0 10px 22px #315a7820; }
-.home-service-icon { display:inline-grid; width:64px; height:64px; place-items:center; border-radius:50%; color:#315f7d; background:linear-gradient(135deg,#d2eafa,#f4dfbb); }
+.moving-card:hover,.moving-card:focus-within { transform:translateY(-7px); border-color:#9bbbd0; box-shadow:0 18px 34px #315a7833; }
+.moving-card:hover::before,.moving-card:focus-within::before { height:6px; }
+.moving-card:hover .moving-icon,.moving-card:focus-within .moving-icon { transform:rotate(-5deg) scale(1.07); }
+.home-service-grid { grid-template-columns:repeat(6,minmax(0,1fr)); row-gap:calc(18px + 1rem); }
+.home-service-grid .home-service-card { grid-column:span 2; display:flex; flex-direction:column; align-items:center; min-height:190px; padding:23px 21px; border:1px solid #c8dce8; border-radius:32px 32px 4px 4px; background:#fff; box-shadow:0 8px 0 #dceaf2,0 13px 22px #315a7818; transition:transform 180ms ease,border-color 180ms ease,box-shadow 180ms ease; }
+.home-service-card:nth-child(4) { grid-column:2 / span 2; }
+.home-service-card:hover,.home-service-card:focus-within { transform:translateY(-3px); border-color:#8fb4ca; box-shadow:0 8px 0 #dceaf2,0 16px 26px #315a7820; }
+.home-service-icon { display:inline-grid; flex-shrink:0; width:64px; height:64px; place-items:center; border-radius:50%; box-shadow:0 0 0 5px #f4f8fa; background:linear-gradient(135deg,#d7e8f8,#f1ddc2); color:#3e6687; }
 .home-service-icon svg { width:30px; height:30px; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
-.home-service-card:nth-child(1) { border-radius:4px; }
-.home-service-card:nth-child(2) { border-radius:22px; border-top-color:#c49c63 !important; box-shadow:0 10px 24px #315a781c; }
-.home-service-card:nth-child(2) .home-service-icon { background:linear-gradient(135deg,#f9e8bc,#d8eaf3); color:#795b28; }
-.home-service-card:nth-child(4),.home-service-card:nth-child(5),.home-service-card:nth-child(6) { border-top:1px solid #c8dce8 !important; border-radius:32px 32px 4px 4px; box-shadow:0 8px 0 #dceaf2,0 13px 22px #315a7818; }
-.home-service-card:nth-child(4) .home-service-icon,.home-service-card:nth-child(5) .home-service-icon,.home-service-card:nth-child(6) .home-service-icon { box-shadow:0 0 0 5px #f4f8fa; background:linear-gradient(135deg,#d7e8f8,#f1ddc2); color:#3e6687; }
 .home-service-card h3 { margin:17px 0 9px; font-family:Georgia,"Times New Roman",serif; font-size:18px; font-weight:400; }
-.home-service-card p { margin:0; color:#586f7d; font-size:12px; line-height:1.75; }
+.home-service-card p { flex:1; margin:0; color:#586f7d; font-size:12px; line-height:1.75; }
+.content-page .home-service-link { display:inline-flex; align-items:center; gap:12px; margin-top:auto; padding:12px 16px; color:#fff; background:#3e78a0; font-size:12px; font-weight:700; }
+.home-service-card p + .home-service-link { margin-top:20px; }
+.content-page .home-service-link:hover { background:#315f7e; }
 .service-grid h3 { margin:17px 0 10px; font-family:Georgia,"Times New Roman",serif; font-size:19px; font-weight:400; }
-.service-grid p,.notice p { margin:0; color:var(--muted); font-size:12px; line-height:1.8; }
-.notice { max-width:1084px; margin:10px auto 0; padding:21px 24px; background:#edf3f7; }
-.notice strong { font-family:Georgia,"Times New Roman",serif; font-size:16px; font-weight:400; }
-.notice p { margin-top:5px; }
-.team-section { padding:75px 28px 20px; }
+.service-grid p { margin:0; color:var(--muted); font-size:12px; line-height:1.8; }
+.team-section { padding:5rem 28px 20px; }
 .team-inner { max-width:1084px; margin:auto; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:56px; }
 .team-inner h2 { margin:0 0 18px; font:400 clamp(30px,3vw,42px)/1.15 Georgia,"Times New Roman",serif; }
 .team-inner > div > p:not(.eyebrow) { color:#526a79; font-size:14px; line-height:1.8; }
@@ -199,9 +195,10 @@ import FSPageLayout from "./FSPageLayout.vue";
 .team-inner figcaption { margin-top:8px; color:#627482; font-size:11px; }
 .bottom-cta { margin-top:5rem; padding:62px 24px 70px; background:#edf3f7; text-align:center; }
 .bottom-cta h2 { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:clamp(25px,4vw,34px); font-weight:400; }
+.bottom-cta p { max-width:650px; margin:16px auto 0; color:#526a79; font-size:13px; line-height:1.8; }
 .button { display:inline-flex; min-height:46px; align-items:center; gap:18px; margin-top:18px; padding:0 19px; color:#fff; background:var(--blue); font-size:11px; font-weight:700; text-decoration:none; }
 .button:hover { background:#21384a; }
-@media(max-width:760px) { .service-grid,.team-inner { grid-template-columns:1fr; } .service-grid article { min-height:0; } .notice { margin-right:28px; margin-left:28px; } .team-section { padding:54px 24px 10px; } .team-inner { gap:28px; } .team-inner img { height:240px; } }
+@media(max-width:760px) { .service-grid,.team-inner { grid-template-columns:1fr; } .home-service-grid .home-service-card { grid-column:auto; } .service-grid article { min-height:0; } .team-section { padding:5rem 24px 10px; } .team-inner { gap:28px; } .team-inner img { height:240px; } }
 @media(max-width:760px) { .hero-inner { grid-template-columns:1fr; gap:24px; } .service-banner-art { height:235px; } }
 @media(max-width:600px) { .page-hero { padding:40px 24px; } .page-hero h1 { font-size:42px; } }
 @media(prefers-reduced-motion:reduce) { .service-banner-art *, .service-banner-art *::before { animation:none !important; } }

@@ -19,7 +19,14 @@ export default route(function (/* { store, ssrContext } */) {
     : (process.env.VUE_ROUTER_MODE === 'history' ? createWebHistory : createWebHashHistory)*/
 
   const Router = createRouter({
-    scrollBehavior: () => ({ left: 0, top: 0 }),
+    scrollBehavior: (to) => {
+      if ((to.path === "/freshstart/credits" && to.hash) ||
+        (to.path === "/freshstart/services/packing-help" && to.hash === "#packing-reading") ||
+        (to.path === "/freshstart/services/unloading-settling" && to.hash === "#settling-reading")) {
+        return { el: to.hash, top: 100 };
+      }
+      return { left: 0, top: 0 };
+    },
 
     // Leave this as is and make changes in quasar.conf.js instead!
     // quasar.conf.js -> build -> vueRouterMode

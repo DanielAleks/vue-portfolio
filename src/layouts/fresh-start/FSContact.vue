@@ -38,9 +38,9 @@
         <aside class="contact-card">
           <span aria-hidden="true">✳</span>
           <h2>Fresh Start Moving LLC</h2>
-          <p>Add your business contact details here before publishing so customers know how to reach you.</p>
-          <div><small>Business phone</small><strong>Add your phone number</strong></div>
-          <div><small>Business email</small><strong>Add your email address</strong></div>
+          <p>Add your contact details here before publishing so customers know how to reach you.</p>
+          <div><small>Phone</small><strong>Add your phone number</strong></div>
+          <div><small>Email</small><strong>Add your email address</strong></div>
         </aside>
       </section>
       <section class="planning-section" aria-labelledby="planning-heading">
@@ -70,9 +70,9 @@
         </div>
       </section>
       <section class="explore-section">
-        <h2>Need help deciding?</h2>
-        <p>Explore our moving and home services to see what might fit your plans. Availability and project scope are confirmed individually.</p>
-        <router-link class="explore-link" to="/freshstart/services">Explore our services <span aria-hidden="true">↗</span></router-link>
+        <h2>Ready to plan your next move?</h2>
+        <p>Start with the details you know. Our planning page can help you prepare for a conversation about the support you need.</p>
+        <router-link class="explore-link" to="/freshstart/get-started">Plan your move <span aria-hidden="true">↗</span></router-link>
       </section>
       <p class="notice">Confirm service availability, the written estimate, and move details before accepting a booking.</p>
     </main>
